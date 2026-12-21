@@ -55,6 +55,8 @@ from __future__ import annotations
 import argparse, json, math
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 import numpy as np
+if not hasattr(np, 'trapz'):  # NumPy>=2.0 removed np.trapz
+    np.trapz = np.trapezoid
 
 VERSION="1.0.0"; PI=math.pi
 CIT="Cit"; DERIVED="Derived"; MEASURE="Measure"
