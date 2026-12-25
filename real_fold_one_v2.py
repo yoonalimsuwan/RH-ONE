@@ -1,4 +1,3 @@
-from __future__ import annotations  # fix: annotations naming optional libraries (e.g. openmm as mm) must not be evaluated at import
 # =============================================================================
 # REAL FOLD ONE – Universal Full-Atom Native Differentiable Refinement Engine
 # =============================================================================
